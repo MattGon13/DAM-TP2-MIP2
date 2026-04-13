@@ -1,5 +1,5 @@
 apiKey/
-.env
+*.env
 *.iml
 .gradle/
 local.properties
