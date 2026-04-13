@@ -1,4 +1,6 @@
-# Overview of the app
+# Catllery
+
+## Application purpose
 The "Catllery" is an app which serves as a gallery for cat photos. The app allows users to view random cat photos or search for photos of certain cat breeds and add or remove them from their favorites.
 
 ## API
