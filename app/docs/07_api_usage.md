@@ -60,3 +60,6 @@ Here there are some information about the interaction with the TheCatAPI. For mo
 {
     "id":"unique-id-of-the-new-favourite"
 }
+
+## API key
+The API key you need to use to interact with the API is located in the file apiKey/apiKey.md.
